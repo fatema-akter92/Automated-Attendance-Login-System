@@ -15,7 +15,8 @@
 
 ## 🛠️ Tech Stack
 
-![Tech Stack](assets/tech-stack.jpg)
+![Tech Stack](<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/8ca4a56c-c534-4af6-8cd9-a77a2ba58959" />
+)
 
 | Technology / Utility | Purpose in Project |
 | :--- | :--- |
