@@ -15,10 +15,8 @@
 
 ## 🛠️ Tech Stack
 
-![Tech Stack](<img width="100" height="78" alt="image" src="https://github.com/user-attachments/assets/8ca4a56c-c534-4af6-8cd9-a77a2ba58959"/>
-)
 
-<img width="1376" height="768" alt="WhatsApp Image 2026-12-02 at 8 16 48 PM" src="https://github.com/user-attachments/assets/258b57e2-b6c6-47d5-b2ab-e951ca2f1a57" />
+<img width="1006" height="546" alt="WhatsApp Image 2026-12-02 at 8 16 48 PM" src="https://github.com/user-attachments/assets/258b57e2-b6c6-47d5-b2ab-e951ca2f1a57" />
 
 
 | Technology / Utility | Purpose in Project |
