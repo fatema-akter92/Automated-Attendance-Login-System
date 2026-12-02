@@ -19,6 +19,8 @@
 <img width="976" height="434" alt="WhatsApp Image 2026-12-02 at 8 16 48 PM" src="https://github.com/user-attachments/assets/258b57e2-b6c6-47d5-b2ab-e951ca2f1a57" />
 
 
+---
+
 | Technology / Utility | Purpose in Project |
 | :--- | :--- |
 | **Bash Shell (`#!/bin/bash`)** | Core scripting language, arrays, loops, functions, and interactive `read` prompts |
